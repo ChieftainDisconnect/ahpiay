@@ -1,0 +1,20 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.log
+.env
+.env.*
+!.env.example
+stockvision.db
+*.db
+*.sqlite
+venv/
+.venv/
+env/
+.pytest_cache/
+tests/
+scripts/
+.git/
+.gitignore
